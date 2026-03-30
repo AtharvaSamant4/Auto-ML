@@ -1,0 +1,74 @@
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python runtime
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# IDE & editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Runtime-generated data
+data/
+artifacts/
+
+# MLflow tracking
+mlruns/
+mlruns.db
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Job state
+job_store.json
+
+# Test data uploads
+test_data/
+
+# Root-level stray CSV/Office files
+*.csv
+*.docx
+*.xlsx
+
+# Frontend (covered by frontend/.gitignore but also here for safety)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# MyPy
+.mypy_cache/
